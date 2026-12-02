@@ -11,7 +11,7 @@ imageAlt: 'The Sīlavāpi lotus mark above the word DNSSEC in large serif type, 
 imageCaption: 'What it is and why it matters'
 ---
 
-Earlier today I opened my inbox to find a whole stack of "Warning: Delay in message delivery" emails, all trying (and failing!) to reach my old ruth@ruthcheesley.co.uk address. Tucked away at the bottom of each one was a rather cryptic error about DNSSEC validation failing.
+Earlier today I had a message from a friend who runs a tool I use, telling me that they had a whole stack of "Warning: Delay in message delivery" emails when trying to email me, all trying (and failing!) to reach my ruth@ruthcheesley.co.uk address. Tucked away at the bottom of each one was a rather cryptic error about DNSSEC validation failing.
 
 I've been running websites and domains for a very long time, and I'll admit DNSSEC has always been one of those settings I switched on, felt vaguely virtuous about and then forgot about. Today it bit me, so I figured it was a good moment to dig in properly and share what I learned.
 
