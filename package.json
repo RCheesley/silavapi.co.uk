@@ -36,11 +36,11 @@
     "@eslint/js": "^10.0.1",
     "@lhci/cli": "^0.15.1",
     "@playwright/test": "^1.65.1",
-    "@vitest/coverage-v8": "^4.1.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "browserslist": "^4.29.5",
     "eslint": "^10.13.0",
     "globals": "^17.11.0",
-    "html-validate": "^11.11.0",
+    "html-validate": "^11.24.0",
     "lightningcss": "^1.33.0",
     "linkinator": "^8.1.0",
     "lucide-static": "^1.43.0",
@@ -54,7 +54,7 @@
     "prettier": "^3.9.6",
     "start-server-and-test": "^3.0.12",
     "turndown": "^7.2.4",
-    "vitest": "^4.1.10"
+    "vitest": "^5.1.2"
   },
   "browserslist": [
     ">= 0.5%",
