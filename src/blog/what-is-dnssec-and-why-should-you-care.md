@@ -46,7 +46,7 @@ The clever bit is the ['chain of trust'](https://www.cloudflare.com/dns/dnssec/h
 
 Here's the gotcha that caught me. My DNS is hosted at Cloudflare, which was signing my records perfectly well, but my domain was registered with Fasthosts. For DNSSEC to work end to end, the DS record from Cloudflare has to be added at the registrar, and Fasthosts don't offer that.
 
-When I checked, there was no DS record at all, so DNSSEC wasn't protecting anything. My best guess is that a mismatched DS record had been hanging around from an earlier setup, and a mismatch is far worse than having nothing. A resolver that sees a signature it can't verify assumes the worst and refuses to answer.
+When I checked, there was no DS record at all, so DNSSEC wasn't protecting anything. My best guess is that I must have turned it on at Cloudflare, and found I couldn't add it on Fasthosts, and totally forgot to turn it off again at Cloudflare! As I found out, a mismatch is far worse than having nothing. A resolver that sees a signature it can't verify assumes the worst and refuses to answer.
 
 It isn't only small folks like me who trip up on this. In May this year the registry for Germany's .de domains published faulty signatures during a routine key change, and [lots of .de sites became unreachable](https://blog.cloudflare.com/de-tld-outage-dnssec/) for anyone using a validating resolver until it was worked around later that evening.
 
