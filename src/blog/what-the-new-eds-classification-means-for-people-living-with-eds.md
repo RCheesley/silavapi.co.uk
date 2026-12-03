@@ -17,9 +17,9 @@ This one has been keenly awaited in the EDS community for a long time, so when a
 
 I was diagnosed with Ehlers-Danlos syndrome at 23, after a long road to [being believed and getting a diagnosis](https://silavapi.co.uk/blog/being-believed-and-getting-a-diagnosis-of-eds/), so changes like this always get my attention.
 
-I've been working through the new papers to figure out what's actually changed, and what it means for those of us living with it day to day. Here's what I found, in plain English (with links so you can check my working!).
+I've been working through the new papers to figure out what's actually changed, and what it means for those of us living with it day to day. Here's what I found (with some help from Claude), in plain English (with links so you can check the original sources).
 
-Just to be clear before we get stuck in - I'm not a doctor, I'm someone who's lived with EDS for a long time and has a habit of reading the research. Please do talk to your own clinician about what any of this means for you.
+Just to be clear before we get stuck in - I'm not a doctor, I'm someone who's lived with EDS for a long time. Please do talk to your own clinician about what any of this means for you.
 
 ## So what's been published?
 
