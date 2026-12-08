@@ -40,7 +40,7 @@
     "browserslist": "^4.29.5",
     "eslint": "^10.13.0",
     "globals": "^17.11.0",
-    "html-validate": "^11.24.0",
+    "html-validate": "^11.25.0",
     "lightningcss": "^1.33.0",
     "linkinator": "^8.1.0",
     "lucide-static": "^1.43.0",
