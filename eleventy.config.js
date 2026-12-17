@@ -216,6 +216,25 @@ export default function (eleventyConfig) {
     return `<figure class="quote quote--light quote--accent"><blockquote class="quote__text">${text}</blockquote>${attr}</figure>`;
   });
 
+  // Callout / update note (usable from Markdown post bodies):
+  //   {% note "Update · 17 December 2026" %}
+  //   Body markdown, including [links](…).
+  //   {% endnote %}
+  // The body is rendered as Markdown so links and emphasis work.
+  eleventyConfig.addPairedShortcode('note', function (content, label = 'Note') {
+    const escLabel = String(label)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+    const body = md.render(content || '').trim();
+    return (
+      `<aside class="note" role="note">` +
+      `<p class="note__label">${escLabel}</p>` +
+      `<div class="note__body">${body}</div>` +
+      `</aside>`
+    );
+  });
+
   // --- Collections --------------------------------------------------------
   eleventyConfig.addCollection('posts', (collectionApi) =>
     collectionApi.getFilteredByGlob('src/blog/**/*.md').sort((a, b) => b.date - a.date)
