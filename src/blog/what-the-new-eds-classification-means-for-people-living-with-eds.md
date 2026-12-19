@@ -13,6 +13,10 @@ imageAlt: 'The Sīlavāpi lotus mark above the words The new EDS classification,
 imageCaption: 'What the Road to 2026 papers mean'
 ---
 
+{% note "Update · 17 December 2026" %}
+A lot has shifted since I wrote this. The community has pushed back hard, The Ehlers-Danlos Society has come out against the key hEDS recommendations, and two of the papers I link to below are being temporarily pulled for review (so some of those links may stop working). I've rounded up where things stand in a follow-up post, [What's happened since the new EDS classification was published](https://silavapi.co.uk/blog/what-happened-since-the-new-eds-classification-was-published/).
+{% endnote %}
+
 This one has been keenly awaited in the EDS community for a long time, so when a link popped up in one of the Slack channels I'm in earlier today, I clicked through pretty quickly! The international experts who define the Ehlers-Danlos syndromes have published the first major update to how EDS is classified since 2017, and it's a big one.
 
 I was diagnosed with Ehlers-Danlos syndrome at 23, after a long road to [being believed and getting a diagnosis](https://silavapi.co.uk/blog/being-believed-and-getting-a-diagnosis-of-eds/), so changes like this always get my attention.
